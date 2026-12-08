@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Building the contour renderer | Marinwood Labs</title>
+  <meta name="description" content="How the homepage draws and animates its terrain lines in the browser.">
+  <meta name="theme-color" content="#090c11">
+  <meta property="og:title" content="Building the contour renderer | Marinwood Labs">
+  <meta property="og:description" content="How the homepage draws and animates its terrain lines in the browser.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="../../assets/site.css?v=44615ba4a2b2">
+  <script src="../../assets/site.js?v=5b38dd783ff8" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="../../index.html" class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span><span>Marinwood Labs</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>Menu</button>
+      <nav id="site-nav" aria-label="Main navigation">
+        <a class="" href="../../apps/index.html">Apps</a><a class="" href="../../about/index.html">About</a><a class="" href="../../journal/index.html" aria-current="location">Journal</a>
+        <a class="nav-contact" href="../../contact/index.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+  <section class="wrap page-intro">
+    <p class="kicker">Engineering</p>
+    <h1>Building the contour renderer</h1>
+    <p class="lead">How the homepage draws and animates its terrain lines in the browser.</p>
+  </section>
+    <article class="wrap prose">
+      <p>The homepage layers 24 procedural contours over landscape artwork inspired by the Marinwood ridgeline. The browser draws the lines on a 2D canvas.</p>
+      <h2>Animate the line geometry</h2>
+      <p>Each ring starts with a radius. Periodic functions vary its shape, and a moving highlight sweeps across the terrain. The renderer recomputes the layout when the canvas changes size.</p>
+      <h2>Render only while the hero is visible</h2>
+      <p>The animation stops when the hero scrolls out of view or the tab is hidden. It starts paused for visitors who prefer reduced motion, and visitors can control playback directly.</p><p><a href="../../journal/index.html">Back to the journal</a></p></article></main>
+  <footer class="site-footer">
+    <div class="wrap footer-top">
+      <div><a href="../../index.html" class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span><span>Marinwood Labs</span></a><p>Independent software lab.</p></div>
+      <nav aria-label="Footer navigation">
+        <a class="" href="../../apps/index.html">Apps</a><a class="" href="../../about/index.html">About</a><a class="" href="../../journal/index.html" aria-current="location">Journal</a><a class="" href="../../contact/index.html">Contact</a>
+      </nav>
+    </div>
+    <div class="wrap footer-bottom">
+      <span>© 2026 Marinwood Labs LLC</span>
+      <div><a class="" href="../../privacy/index.html">Privacy</a><a class="" href="../../terms/index.html">Terms</a></div>
+    </div>
+  </footer>
+</body>
+</html>
